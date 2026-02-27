@@ -1,0 +1,96 @@
+	// C++ code
+//
+const int buzz = 8;
+const int btn = 2;
+const int led = 3;
+
+void setup()
+{
+  pinMode(buzz, OUTPUT);
+  pinMode(btn, INPUT);
+  pinMode(led, OUTPUT);
+}
+
+void loop()
+{
+  bool pressed = digitalRead(btn);
+  Serial.println(pressed);
+  if(pressed)
+  {
+    digitalWrite(led, HIGH);
+  tone(buzz,750);
+    delay(100);
+   tone(buzz,500);
+    delay(100);
+  tone(buzz,750);
+    delay(100);
+   tone(buzz,500);
+    delay(100);
+  tone(buzz,750);
+    delay(100);
+    
+    digitalWrite(led, LOW);
+    noTone(buzz);
+    delay(500);
+    
+    digitalWrite(led, HIGH);
+   tone(buzz,750);
+    delay(100);
+   tone(buzz,500);
+    delay(100);
+    
+    digitalWrite(led, LOW);
+    noTone(buzz);
+    delay(500);
+    
+    digitalWrite(led, HIGH);
+   tone(buzz,750);
+    delay(100);
+   tone(buzz,500);
+    delay(100);
+  tone(buzz,750);
+    delay(100);
+   tone(buzz,500);
+    delay(100);
+  tone(buzz,750);
+    delay(100);
+    
+    digitalWrite(led, LOW);
+  tone(buzz,750);
+    delay(100);
+  tone(buzz,500);
+    delay(100);
+    
+    digitalWrite(led, HIGH);
+  tone(buzz,750);
+      noTone(buzz);
+    delay(200);  
+  tone(buzz,1100);
+    delay(100);
+      noTone(buzz);
+    delay(25);
+  tone(buzz,1100);
+    delay(25);
+     noTone(buzz);
+    delay(25);
+  tone(buzz,1100);
+    delay(50);
+    
+    digitalWrite(led, HIGH);
+  tone(buzz,1100);
+    delay(25);
+      noTone(buzz);
+    delay(75);
+  tone(buzz,1100);
+    delay(25);
+     noTone(buzz);
+    delay(75);
+  tone(buzz,1100);
+    delay(25);
+  }
+  else
+  {
+    digitalWrite(led, LOW);
+    noTone(buzz);
+  }
+}
